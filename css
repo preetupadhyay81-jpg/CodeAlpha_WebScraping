@@ -1,0 +1,20 @@
+# CodeAlpha Web Scraping Project
+
+## Description
+This project extracts quotes and author names from a public website using Python and BeautifulSoup.
+
+## Features
+- Web Scraping
+- HTML Parsing
+- CSV Export
+
+## Technologies
+- Python
+- Requests
+- BeautifulSoup
+
+## How to Run
+
+pip install -r requirements.txt
+
+python web_scraper.py
